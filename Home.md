@@ -3,7 +3,7 @@ PureMVC is a lightweight framework for creating applications based upon the clas
 
 The unit tests are included in this repository.
 
-* [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/docs/PHP/multicore-docs&desc=PureMVC%20API%20Docs:%20PureMVC%20MultiCore%20for%20PHP)
+* [API Docs](http://puremvc.org/pages/docs/PHP/multicore-docs)
 * [Discussion](http://forums.puremvc.org/index.php?topic=2060.0)
 * [Overview Presentation](http://puremvc.tv/#P002/)
 
@@ -12,10 +12,10 @@ The unit tests are included in this repository.
 * [Pipes](https://github.com/PureMVC/puremvc-php-util-pipes/wiki)
 
 ## Status
-Production - [Version 1.0] (https://github.com/PureMVC/puremvc-php-multicore-framework/blob/master/VERSION)
+Production - [Version 1.1.0](https://github.com/PureMVC/puremvc-php-multicore-framework/blob/master/VERSION)
 
 ## Platforms / Technologies
-* [PHP](http://en.wikipedia.org/wiki/PHP)
+* [PHP 5.3+](https://secure.php.net/downloads.php#v5.6.37)
 
 ## License
 * PureMVC MultiCore Framework for PHP (Ported) - Copyright © 2010-2012 Michel Chouinard
